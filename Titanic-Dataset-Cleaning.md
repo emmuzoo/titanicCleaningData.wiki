@@ -1,6 +1,26 @@
-Welcome to the titanicCleaningData wiki!
+El conjunto de datos objeto de análisis se ha obtenido a partir [Titanic](https://www.kaggle.com/c/titanic) que contiene datos sobre la supervivencia de pasajeros abordo del Titanic. Los datos se han dividido en dos grupos:
+
+1. El conjunto de datos de entrenamiento (train.csv). Está constituido por 891 características (columnas) que presentan 12 pasajeros (filas o registros).
+3. El conjunto de datos de pruebas (test.csv). Está constituido por 418 características (columnas) que presentan 11 pasajeros (filas o registros).
+
+También se incluye un conjunto de predicciones (gender_submission.csv) que asumen que todos y solo las pasajeras mujeres sobreviven.
+
+Los campos de este conjunto de datos son los siguientes:
 
 
+Nombre de la Variable | Descripción                           | Valores
+----------------------|---------------------------------------|------------------------------------------------
+Survived              | Survived (1) or died (0)              | Survived (1) or died (0)
+Pclass                | Clase del Pasajero                    | 1 = 1st, 2 = 2nd, 3 = 3rd
+Name                  | Nombre del Pasajero                   | Caracteres
+Sex                   | Sexo del Pasajero                     | female or male
+Age                   | Edad del Pasajero                     | Numérico
+SibSp                 | Número de hermanos / cónyuges a bordo | Numérico
+Parch                 | Número de padres / hijos a bordo      | Numérico
+Ticket                | Número del Ticket                     | Caracteres
+Fare                  | Tarifa                                | Caracteres
+Cabin                 | Cabina                                | Caracteres
+Embarked              | Puerto de embarque                    | C = Cherbourg, Q = Queenstown, S = Southampton
 
 ### Licencia
 Publicado bajo licencia **CC BY-NC_SA 4.0** por los siguientes motivos:
