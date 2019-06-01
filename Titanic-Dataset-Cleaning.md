@@ -1,3 +1,5 @@
+## Descripción del Dataset
+
 El conjunto de datos objeto de análisis se ha obtenido a partir [Titanic](https://www.kaggle.com/c/titanic) que contiene datos sobre la supervivencia de pasajeros abordo del Titanic. Los datos se han dividido en dos grupos:
 
 1. El conjunto de datos de entrenamiento (train.csv). Está constituido por 891 características (columnas) que presentan 12 pasajeros (filas o registros).
@@ -33,8 +35,21 @@ Algunas cadenas de caracteres tienen espacios en blanco al inicio y/o al final.
 Los valores decimales tienen el separador decimal punto (.).
 El resto de las columnas parecen ser números
 
+## 1.2 Importancia y objetivos de los análisis.
+A partir de este conjunto de datos se plantea la problemática de determinar qué variables influyeron más sobre la supervivencia de los pasajeros abordo del Titanic. Además, se podrá proceder a crear modelos de aprendizaje automático que permitan predecir la supervivencia de una persona en función de sus características y contrastes de hipótesis que ayuden a identificar propiedades interesantes en las muestras que puedan ser inferidas con respecto a la población.
 
+# 2. Integración y selección de los datos de interés a analizar.
 
+En primer lugar, inspeccionamos el conjunto de datos sin ningún tipo de pre-procesamiento, para ello se utiliza la función sr().
+
+De este conjunto de datos extraemos las siguientes conclusiones:
+
+1. La característica PassengerId se puede eliminar del conjunto de datos ya que no contribuye a la supervivencia.
+2. La característica Ticket también se puede eliminar del conjunto de datos ya que no parece contribuir a la supervivencia.
+3. De la característica Name se puede extraer el título (por ejemplo, ‘Miss’, ‘Mrs’, etc) y el apellido de la familia y pueden aportar información adicional para determinar la supervivencia.
+4. De la característica Cabina se pueden crear grupos según la letra inicial de la cabina y pueden aportar información adicional para determinar la supervivencia. En los casos que un valor tenga múltiples cabinas a proiri parecen compartir la misma letra y solo cambia el número de cambina, así que también nos quedamos con la primera letra.
+5. De las características SibSp y Parch se puede combinar para obtener el tamaño de la familia y puede aportar información adicional para determinar la supervivencia.
+6. El resto de características (Pclass,Sex,Age,SibSp,Parch,Fare y Embarked) del conjunto de datos serán considerados durante la realización de los análisis .
 
 ### Licencia
 Publicado bajo licencia **CC BY-NC_SA 4.0** por los siguientes motivos:
