@@ -22,6 +22,20 @@ Fare                  | Tarifa                                | Caracteres
 Cabin                 | Cabina                                | Caracteres
 Embarked              | Puerto de embarque                    | C = Cherbourg, Q = Queenstown, S = Southampton
 
+Para este trabajo se utilizan los conjunto de datos entrenamiento y conjunto de datos pruebas como un solo conjunto de datos. Por tanto, este conjunto de datos contiene 1309 registros y 12 características
+
+Del análisis de los ficheros train.csv y test.csv podemos extraer la siguiente información:
+
+Las columnas tienen nombres (nombres de las variables).
+El separador de columnas es el carácter coma (,).
+Las cadenas de caracteres están delimitadas por el carácter comilla doble (").
+Algunas cadenas de caracteres tienen espacios en blanco al inicio y/o al final.
+Los valores decimales tienen el separador decimal punto (.).
+El resto de las columnas parecen ser números
+
+
+
+
 ### Licencia
 Publicado bajo licencia **CC BY-NC_SA 4.0** por los siguientes motivos:
 1. Se debe reconocer y citar la obra del autor, reconociendo el trabajo y las aportaciones originales.
