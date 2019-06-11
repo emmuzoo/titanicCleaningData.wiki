@@ -38,6 +38,10 @@ El resto de las columnas parecen ser números
 ## 1.2 Importancia y objetivos de los análisis.
 A partir de este conjunto de datos se plantea la problemática de determinar qué variables influyeron más sobre la supervivencia de los pasajeros abordo del Titanic. Además, se podrá proceder a crear modelos de aprendizaje automático que permitan predecir la supervivencia de una persona en función de sus características y contrastes de hipótesis que ayuden a identificar propiedades interesantes en las muestras que puedan ser inferidas con respecto a la población.
 
+### Agradecimientos
+El propietario de los datos es kaggle. Agradecemos el compromiso por animar a los novatos en la introducción de la mimeria de datos.
+
+Un especial agradecimiento a Megan Risdal, su tutorial en R ha servido de inspiración para poder llevar a cabo este trabajo práctico.
 
 ### Licencia
 Publicado bajo licencia **CC BY-NC_SA 4.0** por los siguientes motivos:
@@ -55,4 +59,6 @@ Publicado bajo licencia **CC BY-NC_SA 4.0** por los siguientes motivos:
 </p>
 
 ### Recursos
-
+1. [Titanic: Machine Learning from Disaster](https://www.kaggle.com/c/titanic/overview)
+2. [Exploring Survival on the Titanic] (https://www.kaggle.com/mrisdal/exploring-survival-on-the-titanic)
+3. [Megan Risdal] (https://www.kaggle.com/mrisdal)
