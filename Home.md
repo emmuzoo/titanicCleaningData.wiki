@@ -41,7 +41,7 @@ A partir de este conjunto de datos se plantea la problemática de determinar qu�
 ### Agradecimientos
 El propietario de los datos es kaggle. Agradecemos el compromiso por animar a los novatos en la introducción de la mimeria de datos.
 
-Un especial agradecimiento a Megan Risdal, su tutorial en R ha servido de inspiración para poder llevar a cabo este trabajo práctico.
+Un especial agradecimiento a [Megan Risdal](https://www.kaggle.com/mrisdal), su tutorial en R [Exploring Survival on the Titanic](https://www.kaggle.com/mrisdal/exploring-survival-on-the-titanic) ha servido de inspiración para poder llevar a cabo este trabajo práctico.
 
 ### Licencia
 Publicado bajo licencia **CC BY-NC_SA 4.0** por los siguientes motivos:
@@ -59,6 +59,11 @@ Publicado bajo licencia **CC BY-NC_SA 4.0** por los siguientes motivos:
 </p>
 
 ### Recursos
-1. [Titanic: Machine Learning from Disaster](https://www.kaggle.com/c/titanic/overview)
-2. [Exploring Survival on the Titanic] (https://www.kaggle.com/mrisdal/exploring-survival-on-the-titanic)
-3. [Megan Risdal] (https://www.kaggle.com/mrisdal)
+1. [Titanic: Machine Learning from Disaster: overview](https://www.kaggle.com/c/titanic/overview)
+2. [Titanic: Machine Learning from Disaster: Tutorials](https://www.kaggle.com/c/titanic/overview/tutorials)
+3. [Exploring Survival on the Titanic](https://www.kaggle.com/mrisdal/exploring-survival-on-the-titanic)
+4. [Megan Risdal](https://www.kaggle.com/mrisdal)
+5. [Titanic Data Science Solutions](https://www.kaggle.com/startupsci/titanic-data-science-solutions)
+6. [An Interactive Data Science Tutorial](https://www.kaggle.com/helgejo/an-interactive-data-science-tutorial)
+7. [An Interactive Data Science Tutorial](https://www.kaggle.com/helgejo/an-interactive-data-science-tutorial)
+8. [Large families not good for Survival](https://www.kaggle.com/jasonm/large-families-not-good-for-survival)
